@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+}
+
+table {
+    border-collapse: collapse;
+    width: 90%;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+.senin { background-color: pink; }
+.selasa { background-color: lightgreen; }
+.rabu { background-color: lightblue; }
+.kamis { background-color: lightyellow; }
+
+.projek {
+    background-color: #dddddd;
+    font-weight: bold;
+}
+
+.istirahat {
+    background-color: #eeeeee;
+    font-style: italic;
+}
